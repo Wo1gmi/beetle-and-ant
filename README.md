@@ -1,6 +1,6 @@
-<img width="1399" height="983" alt="image" src="https://github.com/user-attachments/assets/94165bb7-874d-469e-b2ed-795fd0915ba6" />
-
 # Beetle & Ant — 2D Insect Simulation (Pygame)
+
+<img width="1099" height="683" alt="image" src="https://github.com/user-attachments/assets/94165bb7-874d-469e-b2ed-795fd0915ba6" />
 
 A small Python project built with Pygame that simulates insects moving and interacting in a 2D environment.
 
